@@ -1,0 +1,11 @@
+project: savantenvs/Onion
+target: infopanel-image
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/infopanel-image/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/fuzz_infopanel_image
+    libfuzzer: true
+    timeout: 5
+    # Seeds are 3-53 KB PNG/JPG images; Mayhem's 8192-byte default would truncate every one.
+    max_length: 131072

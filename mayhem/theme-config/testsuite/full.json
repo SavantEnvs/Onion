@@ -1,0 +1,15 @@
+{
+  "name": "Silky",
+  "author": "Aemiii91",
+  "description": "Onion's default theme",
+  "hideLabels": { "icons": false, "hints": true },
+  "batteryPercentage": { "visible": true, "font": "", "size": 26, "color": "#ffffff",
+    "offsetX": -2, "offsetY": 0, "textAlign": "right", "fixed": true },
+  "frame": { "border-left": 0, "border-right": 0 },
+  "title": { "font": "/customer/app/Exo-2-Bold-Italic.ttf", "size": 28, "color": "#ffffff" },
+  "hint": { "font": "", "size": 26, "color": "#ffffffaa" },
+  "currentpage": { "font": "", "size": 22, "color": "#ffffff" },
+  "total": { "font": "", "size": 22, "color": "#ffffff" },
+  "grid": { "font": "", "grid1x4": 24, "grid3x4": 18, "color": "#686868", "selectedcolor": "#ffffff" },
+  "list": { "font": "", "size": 26, "color": "#ffffff" }
+}

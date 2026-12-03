@@ -1,0 +1,4 @@
+video_driver
+video_driver = "sdl"
+audio_latency = "64"
+input_player1_a = "x"

@@ -1,0 +1,9 @@
+project: savantenvs/Onion
+target: json-game-entry
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/json-game-entry/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/fuzz_json_game_entry
+    libfuzzer: true
+    timeout: 5

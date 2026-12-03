@@ -1,0 +1,9 @@
+project: savantenvs/Onion
+target: file-keyvalue
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/file-keyvalue/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/fuzz_file_keyvalue
+    libfuzzer: true
+    timeout: 30
